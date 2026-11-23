@@ -23,7 +23,7 @@
         "got": "^11.8.5",
         "html-entities": "^2.5.2",
         "jsdom": "^19.0.0",
-        "ktane-lint": "^1.0.14",
+        "ktane-lint": "^1.0.15",
         "langs": "^2.0.0",
         "psl": "^1.8.0",
         "tsx": "^4.16.2",
@@ -638,7 +638,7 @@
 
     "kleur": ["kleur@4.1.5", "", {}, "sha512-o+NO+8WrRiQEE4/7nwRJhN1HWpVmJm511pBHUxPLtp0BUISzlBplORYSmTclCnJvQq2tKu/sgl3xVpkc7ZWuQQ=="],
 
-    "ktane-lint": ["ktane-lint@1.0.14", "", { "dependencies": { "@adobe/css-tools": "^4.5.0", "domhandler": "^6.0.1", "html-validate": "^11.4.0", "htmlparser2": "^12.0.0", "path-browserify": "^1.0.1", "zod": "^4.4.3" } }, "sha512-DPg/7dB1kq33nZSKak/vH/d8pijH7xJEn0mRm4CD7tfiu1RTQ98YILQ/3lXRkWTqg/OGRJTec6N5vXkrTdITIQ=="],
+    "ktane-lint": ["ktane-lint@1.0.15", "", { "dependencies": { "@adobe/css-tools": "^4.5.0", "domhandler": "^6.0.1", "html-validate": "^11.4.0", "htmlparser2": "^12.0.0", "path-browserify": "^1.0.1", "zod": "^4.4.3" } }, "sha512-C5RZcmURINOahCDZWMg2VToiCkITgHVAMLdzDyrI6ri1Y7mXMqNkw+eOUOmlk6G6L9i81sn6tUIhqp2GACvRKw=="],
 
     "langs": ["langs@2.0.0", "", {}, "sha512-v4pxOBEQVN1WBTfB1crhTtxzNLZU9HPWgadlwzWKISJtt6Ku/CnpBrwVy+jFv8StjxsPfwPFzO0CMwdZLJ0/BA=="],
 
